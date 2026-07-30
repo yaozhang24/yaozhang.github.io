@@ -82,6 +82,8 @@ and * : equal contribution.
 ### Journal Papers
 ---
 
+- J. Yang and **Y. Zhang**. **Conformalized Rate-Adaptive Sensing**. Pre-published, 2026. [<img src="../assets/img/pdf-icon.png" width="20px" alt="PDF">](https://arxiv.org/abs/2607.26887) [<img src="../assets/img/github-icon.png" width="20px" alt="GitHub">](https://github.com/jiawei-yang05/Conformalized_Rate_Adaptive_Sensing)
+
 - Y. Liu and **Y. Zhang**. **Multi-Fidelity Quantile Regression**. Pre-published, 2026. [<img src="../assets/img/pdf-icon.png" width="20px" alt="PDF">](https://arxiv.org/abs/2605.10406) [<img src="../assets/img/github-icon.png" width="20px" alt="GitHub">](https://github.com/Yixiang-Kenzo/Multi-Fidelity-Quantile-Regression)
 
 - F. Zheng and **Y. Zhang**. **Fit CATE Once: Model-Assisted Randomization Tests Without Sample Splitting**. Pre-published, 2026. [<img src="../assets/img/pdf-icon.png" width="20px" alt="PDF">](https://arxiv.org/abs/2605.09116) [<img src="../assets/img/github-icon.png" width="20px" alt="GitHub">](https://github.com/fangnanzheng/fit-cate-once)
