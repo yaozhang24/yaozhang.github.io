@@ -1,6 +1,11 @@
-@article{zhang2022sharp,
-  title={Sharp bounds and semiparametric inference in $ L\^{}$\backslash$infty $-and $ L\^{} 2$-sensitivity analysis for observational studies},
+@article{zhang2026average,
+  title={An average-case sensitivity analysis for unmeasured confounding},
   author={Zhang, Yao and Zhao, Qingyuan},
-  journal={arXiv preprint arXiv:2211.04697},
-  year={2022}
+  journal={Biometrika},
+  volume={113},
+  number={2},
+  pages={asag030},
+  year={2026},
+  doi={10.1093/biomet/asag030},
+  publisher={Oxford University Press}
 }

@@ -1,0 +1,6 @@
+@article{yang2026conformalized,
+  title={Conformalized Rate-Adaptive Sensing},
+  author={Yang, Jiawei and Zhang, Yao},
+  journal={arXiv preprint arXiv:2607.26887},
+  year={2026}
+}

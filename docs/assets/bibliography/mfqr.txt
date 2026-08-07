@@ -1,0 +1,6 @@
+@article{liu2026multi,
+  title={Multi-Fidelity Quantile Regression},
+  author={Liu, Yixiang and Zhang, Yao},
+  journal={arXiv preprint arXiv:2605.10406},
+  year={2026}
+}

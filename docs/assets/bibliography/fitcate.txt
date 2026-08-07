@@ -1,0 +1,6 @@
+@article{zheng2026fit,
+  title={Fit CATE Once: Model-Assisted Randomization Tests Without Sample Splitting},
+  author={Zheng, Fangnan and Zhang, Yao},
+  journal={arXiv preprint arXiv:2605.09116},
+  year={2026}
+}

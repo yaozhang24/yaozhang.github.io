@@ -1,8 +1,10 @@
-@article{zhang2024multiple,
+@article{zhang2025multiple,
   title={Multiple conditional randomization tests for lagged and spillover treatment effects},
   author={Zhang, Yao and Zhao, Qingyuan},
   journal={Biometrika},
-  pages={asae042},
-  year={2024},
+  volume={112},
+  number={1},
+  pages={3--16},
+  year={2025},
   publisher={Oxford University Press}
 }
