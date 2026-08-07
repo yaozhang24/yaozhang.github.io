@@ -170,8 +170,8 @@ main { flex: 1 0 auto; padding: 44px 0 72px; }
 
 .hero-figure {
   float: right;
-  width: 340px;
-  margin: 4px 0 22px 40px;
+  width: 320px;
+  margin: 4px 0 22px 36px;
   position: static;          /* deliberately not sticky — the photo must not move */
 }
 .hero-figure img {
