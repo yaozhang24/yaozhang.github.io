@@ -402,3 +402,56 @@ html[data-theme="dark"] .footer a { color: var(--accent-ink); }
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: .82rem; line-height: 1.6; white-space: pre; color: var(--text);
 }
+
+/* ============================================================
+   Group page
+   Uses the existing tokens (--accent, --text-muted, --border …)
+   ============================================================ */
+
+/* the group page's own heading block — larger subtitle and more air before
+   the photos than the shared .page-head gives */
+.group-head { margin-bottom: 46px; }
+.group-head .page-sub { font-size: 1.1rem; }
+
+/* borderless people row — photos and whitespace do the grouping. */
+.people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 64px 16px;
+  align-items: flex-start;
+}
+
+/* 269px = (1124px content column - 3 x 16px gap) / 4, so the seven people
+   lay out 4 + 3 instead of 3 + 3 + 1 and nobody sits alone on a row. */
+.person { width: 269px; text-align: center; padding: 14px 0 0; }
+
+.person-photo { display: block; text-decoration: none; }
+.person-photo:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 50%; }
+
+.person img {
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block; margin: 0 auto 14px;
+  box-shadow: 0 0 0 1px var(--border);
+  transition: box-shadow .18s ease;
+}
+/* only a linked photo gets the hover ring — an unlinked one must not
+   look clickable */
+a.person-photo:hover img { box-shadow: 0 0 0 3px var(--accent-line); }
+
+.person-name { font-size: 1rem; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 3px; }
+.person-role {
+  font-size: .82rem; font-weight: 600; letter-spacing: .03em;
+  color: var(--accent); margin: 0 0 7px;
+}
+.person-edu {
+  font-size: .83rem; line-height: 1.55; color: var(--text-muted);
+  margin: 0;
+}
+
+@media (max-width: 620px) {
+  .people { gap: 44px 16px; justify-content: center; }
+  .person { width: 152px; }
+  .person img { width: 128px; height: 128px; }
+}
