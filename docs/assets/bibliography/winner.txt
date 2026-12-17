@@ -1,0 +1,6 @@
+@article{yang2026best,
+  title={Best Arm Identification via Winner Probability},
+  author={Yang, Le and Zhang, Yao},
+  journal={arXiv preprint arXiv:2612.25988},
+  year={2026}
+}
